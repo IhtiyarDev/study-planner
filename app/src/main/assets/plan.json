@@ -1,0 +1,3189 @@
+{
+ "version": 1,
+ "title": "Çalışma Planı 2026–2029",
+ "start": "2026-12-08",
+ "end": "2029-02-07",
+ "subjects": [
+  {
+   "id": "kpss",
+   "color": "#2B4AD6"
+  },
+  {
+   "id": "english",
+   "color": "#0E7C66"
+  },
+  {
+   "id": "modeling",
+   "color": "#BE185D"
+  },
+  {
+   "id": "project",
+   "color": "#6D3FC0"
+  },
+  {
+   "id": "review",
+   "color": "#475569"
+  }
+ ],
+ "longBreak": {
+  "start": "2027-05-22",
+  "end": "2027-11-07",
+  "notes": [
+   {
+    "subject": "kpss",
+    "text": "Özet notlar + kartlar (sadece oku)"
+   },
+   {
+    "subject": "english",
+    "text": "Kağıt kelime kartı, günde 10 kelime"
+   },
+   {
+    "subject": "modeling",
+    "text": "Tam ara"
+   },
+   {
+    "subject": "project",
+    "text": "Tam ara"
+   }
+  ]
+ },
+ "periods": [
+  {
+   "id": "2026-12",
+   "title": "ARALIK 2026",
+   "subtitle": "",
+   "start": "2026-12-08",
+   "end": "2027-01-07",
+   "slots": [
+    {
+     "subject": "kpss",
+     "start": "09:00",
+     "end": "11:30"
+    },
+    {
+     "subject": "english",
+     "start": "11:30",
+     "end": "12:00"
+    },
+    {
+     "subject": "modeling",
+     "start": "13:30",
+     "end": "15:00"
+    },
+    {
+     "subject": "project",
+     "start": "15:15",
+     "end": "17:30"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Temel kavramlar",
+      "EBOB-EKOK",
+      "Üslü",
+      "Eşitsizlik"
+     ],
+     [
+      "To be",
+      "Present Simple",
+      "Present Continuous",
+      "Past Simple"
+     ],
+     [
+      "Arayüz",
+      "Extrude",
+      "Bevel",
+      "Loop cut"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "2": [
+     [
+      "Sözcükte anlam",
+      "Cümlede anlam",
+      "Paragraf",
+      "Yazım"
+     ],
+     [
+      "Zamirler",
+      "A-An-The",
+      "İyelik",
+      "Temel soru"
+     ],
+     [
+      "Transform",
+      "Ölçek-oran",
+      "Referans",
+      "Basit nesne"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "3": [
+     [
+      "Bölünebilme",
+      "Rasyonel",
+      "Köklü",
+      "Mutlak değer"
+     ],
+     [
+      "Çoğul",
+      "Sayılar",
+      "Renkler",
+      "Aile"
+     ],
+     [
+      "Modifier",
+      "Array",
+      "Mirror",
+      "Boolean"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "4": [
+     [
+      "İslamiyet öncesi",
+      "Türk-İslam",
+      "Selçuklu",
+      "Osmanlı kuruluş"
+     ],
+     [
+      "Emir kipi",
+      "Sıfatlar",
+      "Edatlar",
+      "Saat-tarih"
+     ],
+     [
+      "Nesne modelleme",
+      "Silindir",
+      "Küp",
+      "Küre"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "5": [
+     [
+      "Deneme (bölüm)",
+      "Deneme",
+      "Deneme",
+      "Deneme + analiz"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Basit eşya",
+      "Masa",
+      "Sandalye",
+      "Bardak"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "6": [
+     [
+      "Mat 30",
+      "Mat 30",
+      "Mat 30",
+      "Mat 30"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Blender tekrar",
+      "Modelleme",
+      "Modelleme",
+      "Modelleme"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "7": [
+     [
+      "Haftalık tekrar",
+      "Haftalık tekrar",
+      "Haftalık tekrar",
+      "Haftalık tekrar"
+     ],
+     [
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2027-01",
+   "title": "OCAK 2027",
+   "subtitle": "",
+   "start": "2027-01-08",
+   "end": "2027-02-07",
+   "slots": [
+    {
+     "subject": "kpss",
+     "start": "09:00",
+     "end": "11:30"
+    },
+    {
+     "subject": "english",
+     "start": "11:30",
+     "end": "12:00"
+    },
+    {
+     "subject": "modeling",
+     "start": "13:30",
+     "end": "15:00"
+    },
+    {
+     "subject": "project",
+     "start": "15:15",
+     "end": "17:30"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Oran-orantı",
+      "Problemler",
+      "Yaş",
+      "İşçi"
+     ],
+     [
+      "Future will",
+      "Going to",
+      "Can",
+      "Must"
+     ],
+     [
+      "Nesne modelleme",
+      "Mimari parça",
+      "Duvar-kapı",
+      "Çatı"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "2": [
+     [
+      "Paragraf",
+      "Anlatım teknikleri",
+      "Dil bilgisi",
+      "Ses bilgisi"
+     ],
+     [
+      "Should",
+      "Could",
+      "May-might",
+      "Have to"
+     ],
+     [
+      "Mobilya",
+      "Masa detay",
+      "Sandalye detay",
+      "Dolap"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "3": [
+     [
+      "EBOB-EKOK soru",
+      "Rasyonel soru",
+      "Üslü soru",
+      "Köklü soru"
+     ],
+     [
+      "Geçmiş zaman",
+      "Düzensiz fiil",
+      "Past Continuous",
+      "Used to"
+     ],
+     [
+      "Materyal giriş",
+      "Renk",
+      "Pürüzlülük",
+      "Metalik"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "4": [
+     [
+      "Osmanlı yükselme",
+      "Fatih",
+      "Yavuz",
+      "Kanuni"
+     ],
+     [
+      "Comparatives",
+      "Superlatives",
+      "As...as",
+      "Too-enough"
+     ],
+     [
+      "PBR giriş",
+      "Base color",
+      "Roughness",
+      "Normal map"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "5": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme + analiz"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Doku giriş",
+      "Image texture",
+      "UV giriş",
+      "Doku uygula"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "6": [
+     [
+      "Mat 30",
+      "Mat 30",
+      "Tür 30",
+      "Tür 30"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Modelleme",
+      "Materyal",
+      "Modelleme",
+      "Materyal"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "7": [
+     [
+      "Tekrar",
+      "Tekrar",
+      "Tekrar",
+      "Tekrar"
+     ],
+     [
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2027-02",
+   "title": "ŞUBAT 2027",
+   "subtitle": "",
+   "start": "2027-02-08",
+   "end": "2027-03-07",
+   "slots": [
+    {
+     "subject": "kpss",
+     "start": "09:00",
+     "end": "11:30"
+    },
+    {
+     "subject": "english",
+     "start": "11:30",
+     "end": "12:00"
+    },
+    {
+     "subject": "modeling",
+     "start": "13:30",
+     "end": "15:00"
+    },
+    {
+     "subject": "project",
+     "start": "15:15",
+     "end": "17:30"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Kümeler",
+      "İşlem",
+      "Permütasyon",
+      "Kombinasyon"
+     ],
+     [
+      "Present Perfect",
+      "For-since",
+      "Already-yet",
+      "Just"
+     ],
+     [
+      "Materyal tekrar",
+      "Shader",
+      "Node giriş",
+      "Basit shader"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "2": [
+     [
+      "Osmanlı duraklama",
+      "Gerileme",
+      "Dağılma",
+      "Kültür-uygarlık"
+     ],
+     [
+      "Passive",
+      "Passive past",
+      "By ile",
+      "Soru passive"
+     ],
+     [
+      "Nesne modelleme",
+      "Vazo",
+      "Lamba",
+      "Kitap"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "3": [
+     [
+      "Oran-orantı soru",
+      "Problem soru",
+      "Kümeler soru",
+      "İşlem soru"
+     ],
+     [
+      "Conditionals 0",
+      "Type 1",
+      "Type 2",
+      "Karışık"
+     ],
+     [
+      "Materyal",
+      "Ahşap",
+      "Metal",
+      "Cam"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "4": [
+     [
+      "Coğrafya konum",
+      "Yer şekilleri",
+      "İklim",
+      "Bitki örtüsü"
+     ],
+     [
+      "Reported speech",
+      "Relative clause",
+      "Bağlaçlar",
+      "Karışık"
+     ],
+     [
+      "Karakter blok-out",
+      "Silüet",
+      "Oran",
+      "Referans"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "5": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme + analiz"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Karakter gövde",
+      "Kafa",
+      "Kol",
+      "Bacak"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "6": [
+     [
+      "Mat 30",
+      "Tür 30",
+      "Mat 30",
+      "Tür 30"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Modelleme",
+      "Materyal",
+      "Modelleme",
+      "Materyal"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "7": [
+     [
+      "Tekrar",
+      "Tekrar",
+      "Tekrar",
+      "Tekrar"
+     ],
+     [
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2027-03",
+   "title": "MART 2027",
+   "subtitle": "",
+   "start": "2027-03-08",
+   "end": "2027-04-07",
+   "slots": [
+    {
+     "subject": "kpss",
+     "start": "09:00",
+     "end": "11:30"
+    },
+    {
+     "subject": "english",
+     "start": "11:30",
+     "end": "12:00"
+    },
+    {
+     "subject": "modeling",
+     "start": "13:30",
+     "end": "15:00"
+    },
+    {
+     "subject": "project",
+     "start": "15:15",
+     "end": "17:30"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Permütasyon soru",
+      "Olasılık",
+      "Geometri giriş",
+      "Üçgen"
+     ],
+     [
+      "B1 tekrar",
+      "Phrasal verb",
+      "Collocation",
+      "Kelime"
+     ],
+     [
+      "Karakter detay",
+      "Yüz",
+      "El",
+      "Ayak"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "2": [
+     [
+      "I. Dünya",
+      "Mondros",
+      "Kongreler",
+      "Millî Mücadele"
+     ],
+     [
+      "Conditionals 3",
+      "Mixed",
+      "Wish",
+      "Karışık"
+     ],
+     [
+      "Retopology giriş",
+      "Topoloji",
+      "Loop",
+      "Temiz mesh"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "3": [
+     [
+      "Coğrafya toprak",
+      "Akarsu",
+      "Göl",
+      "Yer altı su"
+     ],
+     [
+      "İleri zaman",
+      "Perfect continuous",
+      "Karışık",
+      "Kelime"
+     ],
+     [
+      "UV açma",
+      "Seam",
+      "Unwrap",
+      "Doku yerleştir"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "4": [
+     [
+      "Vatandaşlık hukuk",
+      "Anayasa",
+      "İnsan hakları",
+      "İdare"
+     ],
+     [
+      "Teknik kelime",
+      "AI terim",
+      "Blender terim",
+      "Tekrar"
+     ],
+     [
+      "Materyal ileri",
+      "Prosedürel",
+      "Noise",
+      "Voronoi"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "5": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme + analiz"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Karakter + materyal",
+      "Renk",
+      "Doku",
+      "Render test"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "6": [
+     [
+      "Mat 30",
+      "Tür 30",
+      "Tarih 30",
+      "Coğrafya 20"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Modelleme",
+      "UV",
+      "Materyal",
+      "Render"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "7": [
+     [
+      "Tekrar",
+      "Tekrar",
+      "Tekrar",
+      "Tekrar"
+     ],
+     [
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2027-04",
+   "title": "NİSAN 2027",
+   "subtitle": "",
+   "start": "2027-04-08",
+   "end": "2027-05-07",
+   "slots": [
+    {
+     "subject": "kpss",
+     "start": "09:00",
+     "end": "11:30"
+    },
+    {
+     "subject": "english",
+     "start": "11:30",
+     "end": "12:00"
+    },
+    {
+     "subject": "modeling",
+     "start": "13:30",
+     "end": "15:00"
+    },
+    {
+     "subject": "project",
+     "start": "15:15",
+     "end": "17:30"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Geometri",
+      "Dörtgen",
+      "Çember",
+      "Katı cisim"
+     ],
+     [
+      "B1 pekiştirme",
+      "Okuma strateji",
+      "Paragraf",
+      "Kelime"
+     ],
+     [
+      "Karakter final",
+      "Detay",
+      "Temizlik",
+      "Materyal"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "2": [
+     [
+      "TBMM",
+      "Cepheler",
+      "Atatürk ilke",
+      "İnkılaplar"
+     ],
+     [
+      "Teknik okuma",
+      "AI makale",
+      "Blender doc",
+      "Özet"
+     ],
+     [
+      "Rigging giriş",
+      "İskelet",
+      "Kemik",
+      "Ağırlık"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "3": [
+     [
+      "Coğrafya beşerî",
+      "Nüfus",
+      "Yerleşme",
+      "Ekonomi"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Ağırlık boyama",
+      "Test",
+      "Düzeltme",
+      "Poz"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "4": [
+     [
+      "Vatandaşlık tekrar",
+      "Güncel",
+      "Güncel",
+      "Güncel"
+     ],
+     [
+      "Konuşma",
+      "Telaffuz",
+      "Dinleme",
+      "Tekrar"
+     ],
+     [
+      "Animasyon giriş",
+      "Keyframe",
+      "Timeline",
+      "Basit hareket"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "5": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme + analiz"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Animasyon",
+      "Yürüyüş",
+      "Döngü",
+      "Render test"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "6": [
+     [
+      "Mat 30",
+      "Tür 30",
+      "Tarih 30",
+      "Coğrafya 20"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Render",
+      "Işık",
+      "Kamera",
+      "Turntable"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "7": [
+     [
+      "Tekrar",
+      "Tekrar",
+      "Tekrar",
+      "Tekrar"
+     ],
+     [
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2027-05",
+   "title": "MAYIS 2027",
+   "subtitle": "",
+   "start": "2027-05-08",
+   "end": "2027-06-07",
+   "slots": [
+    {
+     "subject": "kpss",
+     "start": "09:00",
+     "end": "11:30"
+    },
+    {
+     "subject": "english",
+     "start": "11:30",
+     "end": "12:00"
+    },
+    {
+     "subject": "modeling",
+     "start": "13:30",
+     "end": "15:00"
+    },
+    {
+     "subject": "project",
+     "start": "15:15",
+     "end": "17:30"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme"
+     ],
+     [
+      "B1 final",
+      "Teknik",
+      "Teknik",
+      "Tekrar"
+     ],
+     [
+      "Render",
+      "Işık",
+      "Kompozisyon",
+      "Portfolyo"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "2": [
+     [
+      "Atatürk dönemi",
+      "Dış politika",
+      "Çağdaş",
+      "Tekrar"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Portfolyo",
+      "Düzenle",
+      "Render",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "3": [
+     [
+      "Coğrafya ekonomi",
+      "Sanayi",
+      "Ulaşım",
+      "Ticaret"
+     ],
+     [
+      "Teknik",
+      "Teknik",
+      "Teknik",
+      "Tekrar"
+     ],
+     [
+      "Final",
+      "Render",
+      "Sunum",
+      "Portfolyo"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "4": [
+     [
+      "Vatandaşlık final",
+      "Güncel",
+      "Güncel",
+      "Güncel"
+     ],
+     [
+      "Konuşma",
+      "Sunum",
+      "Yazma",
+      "Tekrar"
+     ],
+     [
+      "Render",
+      "Işık",
+      "Kamera",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "5": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme + analiz"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Portfolyo",
+      "Düzenle",
+      "Render",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "6": [
+     [
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Final",
+      "Render",
+      "Sunum",
+      "Portfolyo"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "7": [
+     [
+      "Tekrar",
+      "Tekrar",
+      "Tekrar",
+      "Tekrar"
+     ],
+     [
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2027-11",
+   "title": "KASIM 2027",
+   "subtitle": "Adaptasyon",
+   "start": "2027-11-08",
+   "end": "2027-12-07",
+   "slots": [
+    {
+     "subject": "kpss",
+     "start": "09:00",
+     "end": "12:30"
+    },
+    {
+     "subject": "english",
+     "start": "13:30",
+     "end": "13:50"
+    },
+    {
+     "subject": "modeling",
+     "start": "14:00",
+     "end": "15:15"
+    },
+    {
+     "subject": "project",
+     "start": "15:30",
+     "end": "17:00"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Mat tekrar",
+      "Tür tekrar",
+      "Tarih tekrar",
+      "Coğrafya tekrar"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Arayüz tazele",
+      "Model",
+      "Materyal",
+      "Render"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "2": [
+     [
+      "Mat soru",
+      "Tür soru",
+      "Tarih soru",
+      "Coğrafya soru"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Model",
+      "Materyal",
+      "Render",
+      "Portfolyo"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "3": [
+     [
+      "Mat soru",
+      "Tür soru",
+      "Vatandaşlık",
+      "Güncel"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Karakter",
+      "Retopology",
+      "UV",
+      "Materyal"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "4": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Rigging",
+      "Animasyon",
+      "Render",
+      "Portfolyo"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "5": [
+     [
+      "Deneme analiz",
+      "Analiz",
+      "Analiz",
+      "Analiz"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Render",
+      "Işık",
+      "Kamera",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "6": [
+     [
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Portfolyo",
+      "Düzenle",
+      "Render",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "7": [
+     [
+      "Tekrar",
+      "Tekrar",
+      "Tekrar",
+      "Tekrar"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2027-12_2028-01",
+   "title": "ARALIK 2027 – OCAK 2028",
+   "subtitle": "Deneme + Eksik Kapatma",
+   "start": "2027-12-08",
+   "end": "2028-02-07",
+   "slots": [
+    {
+     "subject": "kpss",
+     "start": "09:00",
+     "end": "13:00"
+    },
+    {
+     "subject": "english",
+     "start": "13:45",
+     "end": "14:05"
+    },
+    {
+     "subject": "modeling",
+     "start": "14:15",
+     "end": "15:15"
+    },
+    {
+     "subject": "project",
+     "start": "15:30",
+     "end": "16:45"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Mat eksik",
+      "Tür eksik",
+      "Tarih eksik",
+      "Coğrafya eksik"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Model",
+      "Materyal",
+      "Render",
+      "Portfolyo"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "2": [
+     [
+      "Mat soru",
+      "Tür soru",
+      "Tarih soru",
+      "Coğrafya soru"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Karakter",
+      "Detay",
+      "Materyal",
+      "Render"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "3": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Rigging",
+      "Animasyon",
+      "Render",
+      "Portfolyo"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "4": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Render",
+      "Işık",
+      "Kamera",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "5": [
+     [
+      "Analiz",
+      "Analiz",
+      "Analiz",
+      "Analiz"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Portfolyo",
+      "Düzenle",
+      "Render",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "6": [
+     [
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Portfolyo",
+      "Düzenle",
+      "Render",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "7": [
+     [
+      "Tekrar",
+      "Tekrar",
+      "Tekrar",
+      "Tekrar"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2028-02_2028-04",
+   "title": "ŞUBAT – NİSAN 2028",
+   "subtitle": "Deneme Maratonu",
+   "start": "2028-02-08",
+   "end": "2028-05-07",
+   "slots": [
+    {
+     "subject": "kpss",
+     "start": "09:00",
+     "end": "13:30"
+    },
+    {
+     "subject": "english",
+     "start": "14:00",
+     "end": "14:15"
+    },
+    {
+     "subject": "modeling",
+     "start": "14:30",
+     "end": "15:15"
+    },
+    {
+     "subject": "project",
+     "start": "15:30",
+     "end": "16:30"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Model",
+      "Materyal",
+      "Render",
+      "Portfolyo"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "2": [
+     [
+      "Analiz",
+      "Analiz",
+      "Analiz",
+      "Analiz"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Karakter",
+      "Detay",
+      "Materyal",
+      "Render"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "3": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "Deneme"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Rigging",
+      "Animasyon",
+      "Render",
+      "Portfolyo"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "4": [
+     [
+      "Analiz",
+      "Analiz",
+      "Analiz",
+      "Analiz"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Render",
+      "Işık",
+      "Kamera",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "5": [
+     [
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Portfolyo",
+      "Düzenle",
+      "Render",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "6": [
+     [
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "Portfolyo",
+      "Düzenle",
+      "Render",
+      "Final"
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "7": [
+     [
+      "Tekrar",
+      "Tekrar",
+      "Tekrar",
+      "Tekrar"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2028-05_2028-07",
+   "title": "MAYIS – TEMMUZ 2028",
+   "subtitle": "Final",
+   "start": "2028-05-08",
+   "end": "2028-08-07",
+   "slots": [
+    {
+     "subject": "kpss",
+     "start": "09:00",
+     "end": "14:30"
+    },
+    {
+     "subject": "english",
+     "start": "15:00",
+     "end": "15:15"
+    },
+    {
+     "subject": "modeling",
+     "start": "15:30",
+     "end": "16:10"
+    },
+    {
+     "subject": "project",
+     "start": "16:20",
+     "end": "16:50"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      "SINAV"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      ""
+     ],
+     [
+      "Portfolyo",
+      "Portfolyo",
+      "Portfolyo",
+      ""
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "2": [
+     [
+      "Analiz",
+      "Analiz",
+      "Analiz",
+      ""
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      ""
+     ],
+     [
+      "Render",
+      "Render",
+      "Render",
+      ""
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "3": [
+     [
+      "Deneme",
+      "Deneme",
+      "Deneme",
+      ""
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      ""
+     ],
+     [
+      "Portfolyo",
+      "Portfolyo",
+      "Portfolyo",
+      ""
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "4": [
+     [
+      "Analiz",
+      "Analiz",
+      "Analiz",
+      ""
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      ""
+     ],
+     [
+      "Render",
+      "Render",
+      "Render",
+      ""
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "5": [
+     [
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme",
+      ""
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      ""
+     ],
+     [
+      "Portfolyo",
+      "Portfolyo",
+      "Portfolyo",
+      ""
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "6": [
+     [
+      "Tam deneme",
+      "Tam deneme",
+      "Tam deneme",
+      ""
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      ""
+     ],
+     [
+      "Portfolyo",
+      "Portfolyo",
+      "Portfolyo",
+      ""
+     ],
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ]
+    ],
+    "7": [
+     [
+      "Tekrar",
+      "Tekrar",
+      "Tekrar",
+      "Tekrar"
+     ],
+     [
+      "Okuma",
+      "Okuma",
+      "Okuma",
+      "Okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2028-08_2028-09",
+   "title": "AĞUSTOS – EYLÜL 2028",
+   "subtitle": "Proje + Modelleme",
+   "start": "2028-08-08",
+   "end": "2028-10-07",
+   "slots": [
+    {
+     "subject": "project",
+     "start": "09:00",
+     "end": "11:30"
+    },
+    {
+     "subject": "english",
+     "start": "11:30",
+     "end": "12:00"
+    },
+    {
+     "subject": "modeling",
+     "start": "13:30",
+     "end": "16:00"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "C1 dilbilgisi",
+      "İleri zamanlar",
+      "Inversion",
+      "Tekrar"
+     ],
+     [
+      "Yeni karakter",
+      "Blok-out",
+      "Detay",
+      "Retopology"
+     ]
+    ],
+    "2": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Akademik okuma",
+      "Akademik okuma",
+      "Akademik okuma",
+      "Özet"
+     ],
+     [
+      "UV",
+      "Doku",
+      "Materyal",
+      "Render"
+     ]
+    ],
+    "3": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Rig",
+      "Animasyon",
+      "Yürüyüş",
+      "Render"
+     ]
+    ],
+    "4": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Essay yazma",
+      "Essay yazma",
+      "Düzeltme",
+      "Tekrar"
+     ],
+     [
+      "Sahne",
+      "Işık",
+      "Kamera",
+      "Kompozisyon"
+     ]
+    ],
+    "5": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Geometry Nodes",
+      "GN pratik",
+      "Prosedürel",
+      "Render"
+     ]
+    ],
+    "6": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Teknik makale",
+      "Teknik makale",
+      "Video-dinleme",
+      "Özet"
+     ],
+     [
+      "Portfolyo",
+      "Düzenle",
+      "Render",
+      "Paylaş"
+     ]
+    ],
+    "7": [
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2028-10_2028-11",
+   "title": "EKİM – KASIM 2028",
+   "subtitle": "Proje + Modelleme",
+   "start": "2028-10-08",
+   "end": "2028-12-07",
+   "slots": [
+    {
+     "subject": "project",
+     "start": "09:00",
+     "end": "11:30"
+    },
+    {
+     "subject": "english",
+     "start": "11:30",
+     "end": "12:00"
+    },
+    {
+     "subject": "modeling",
+     "start": "13:30",
+     "end": "16:00"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "C1 dilbilgisi",
+      "İleri zamanlar",
+      "Inversion",
+      "Tekrar"
+     ],
+     [
+      "Yeni karakter",
+      "Blok-out",
+      "Detay",
+      "Retopology"
+     ]
+    ],
+    "2": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Akademik okuma",
+      "Akademik okuma",
+      "Akademik okuma",
+      "Özet"
+     ],
+     [
+      "UV",
+      "Doku",
+      "Materyal",
+      "Render"
+     ]
+    ],
+    "3": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Rig",
+      "Animasyon",
+      "Yürüyüş",
+      "Render"
+     ]
+    ],
+    "4": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Essay yazma",
+      "Essay yazma",
+      "Düzeltme",
+      "Tekrar"
+     ],
+     [
+      "Sahne",
+      "Işık",
+      "Kamera",
+      "Kompozisyon"
+     ]
+    ],
+    "5": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Geometry Nodes",
+      "GN pratik",
+      "Prosedürel",
+      "Render"
+     ]
+    ],
+    "6": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Teknik makale",
+      "Teknik makale",
+      "Video-dinleme",
+      "Özet"
+     ],
+     [
+      "Portfolyo",
+      "Düzenle",
+      "Render",
+      "Paylaş"
+     ]
+    ],
+    "7": [
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2028-12_2029-01",
+   "title": "ARALIK 2028 – OCAK 2029",
+   "subtitle": "Proje + Modelleme",
+   "start": "2028-12-08",
+   "end": "2029-02-07",
+   "slots": [
+    {
+     "subject": "project",
+     "start": "09:00",
+     "end": "11:30"
+    },
+    {
+     "subject": "english",
+     "start": "11:30",
+     "end": "12:00"
+    },
+    {
+     "subject": "modeling",
+     "start": "13:30",
+     "end": "16:00"
+    }
+   ],
+   "days": {
+    "1": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "C1 dilbilgisi",
+      "İleri zamanlar",
+      "Inversion",
+      "Tekrar"
+     ],
+     [
+      "Yeni karakter",
+      "Blok-out",
+      "Detay",
+      "Retopology"
+     ]
+    ],
+    "2": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Akademik okuma",
+      "Akademik okuma",
+      "Akademik okuma",
+      "Özet"
+     ],
+     [
+      "UV",
+      "Doku",
+      "Materyal",
+      "Render"
+     ]
+    ],
+    "3": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Kelime",
+      "Kelime",
+      "Kelime",
+      "Kelime"
+     ],
+     [
+      "Rig",
+      "Animasyon",
+      "Yürüyüş",
+      "Render"
+     ]
+    ],
+    "4": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Essay yazma",
+      "Essay yazma",
+      "Düzeltme",
+      "Tekrar"
+     ],
+     [
+      "Sahne",
+      "Işık",
+      "Kamera",
+      "Kompozisyon"
+     ]
+    ],
+    "5": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "10 kelime",
+      "10 kelime",
+      "10 kelime",
+      "10 kelime"
+     ],
+     [
+      "Geometry Nodes",
+      "GN pratik",
+      "Prosedürel",
+      "Render"
+     ]
+    ],
+    "6": [
+     [
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması",
+      "Proje çalışması"
+     ],
+     [
+      "Teknik makale",
+      "Teknik makale",
+      "Video-dinleme",
+      "Özet"
+     ],
+     [
+      "Portfolyo",
+      "Düzenle",
+      "Render",
+      "Paylaş"
+     ]
+    ],
+    "7": [
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma",
+      "30 dk okuma"
+     ],
+     [
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  }
+ ],
+ "topics": [
+  {
+   "subject": "kpss",
+   "groups": [
+    {
+     "id": "turkish",
+     "title": "Türkçe",
+     "questions": 30,
+     "items": [
+      {
+       "id": "kpss.turkish.1",
+       "name": "Sözcükte Anlam",
+       "sub": "Gerçek, mecaz, terim, yan anlam; eş, zıt, sesteş; somut-soyut; genel-özel; nicel-nitel"
+      },
+      {
+       "id": "kpss.turkish.2",
+       "name": "Cümlede Anlam",
+       "sub": "Neden-sonuç, amaç-sonuç, koşul, karşılaştırma, olasılık, varsayım, öneri, uyarı, pişmanlık; öznel-nesnel; doğrudan-dolaylı anlatım"
+      },
+      {
+       "id": "kpss.turkish.3",
+       "name": "Paragraf",
+       "sub": "Ana düşünce, yardımcı düşünce, konu, başlık; giriş-gelişme-sonuç; anlatım biçimleri (öyküleyici, betimleyici, açıklayıcı, tartışmacı); düşünceyi geliştirme yolları (tanımlama, örnekleme, karşılaştırma, tanık gösterme, sayısal veriler, benzetme)"
+      },
+      {
+       "id": "kpss.turkish.4",
+       "name": "Sözel Mantık",
+       "sub": "Akıl yürütme, muhakeme, tablo/şekil yorumlama"
+      },
+      {
+       "id": "kpss.turkish.5",
+       "name": "Ses Bilgisi",
+       "sub": "Ünlü-ünsüz harfler; ses olayları (düşme, türeme, benzeşme, yumuşama, sertleşme)"
+      },
+      {
+       "id": "kpss.turkish.6",
+       "name": "Yapı Bilgisi",
+       "sub": "Kök, ek, yapım-çekim eki, gövde, birleşik sözcük"
+      },
+      {
+       "id": "kpss.turkish.7",
+       "name": "Sözcük Türleri",
+       "sub": "İsim, sıfat, zamir, zarf, edat, bağlaç, ünlem, fiil, fiilimsi"
+      },
+      {
+       "id": "kpss.turkish.8",
+       "name": "Cümle Bilgisi",
+       "sub": "Öğeler (özne, yüklem, nesne, dolaylı tümleç, zarf tümleci); cümle türleri"
+      },
+      {
+       "id": "kpss.turkish.9",
+       "name": "Yazım Kuralları",
+       "sub": "Büyük harf, sayıların yazımı, birleşik sözcükler, “de/da”, “ki”, “mi”"
+      },
+      {
+       "id": "kpss.turkish.10",
+       "name": "Noktalama İşaretleri",
+       "sub": "Nokta, virgül, noktalı virgül, iki nokta, üç nokta, soru, ünlem, tırnak, parantez, kesme, kısa çizge"
+      },
+      {
+       "id": "kpss.turkish.11",
+       "name": "Anlatım Bozuklukları",
+       "sub": "Anlamsal (gereksiz sözcük, yanlış anlam, çelişki); yapısal (özne-yüklem uyumsuzluğu, eksik öğe, tamlama hatası)"
+      }
+     ]
+    },
+    {
+     "id": "math",
+     "title": "Matematik",
+     "questions": 30,
+     "items": [
+      {
+       "id": "kpss.math.1",
+       "name": "Temel Kavramlar",
+       "sub": "Sayı kümeleri, ardışık sayılar, tek-çift, pozitif-negatif"
+      },
+      {
+       "id": "kpss.math.2",
+       "name": "Sayılar",
+       "sub": "Doğal, tam, rasyonel, ondalık, basamak çözümlemesi"
+      },
+      {
+       "id": "kpss.math.3",
+       "name": "Bölünebilme Kuralları",
+       "sub": "2,3,4,5,6,8,9,10,11; kalan bulma"
+      },
+      {
+       "id": "kpss.math.4",
+       "name": "Asal Çarpanlar / EBOB-EKOK",
+       "sub": "Asal sayılar, çarpanlara ayırma, EBOB-EKOK problemleri"
+      },
+      {
+       "id": "kpss.math.5",
+       "name": "Rasyonel Sayılar",
+       "sub": "Dört işlem, sıralama, ondalık dönüşüm"
+      },
+      {
+       "id": "kpss.math.6",
+       "name": "Eşitsizlikler",
+       "sub": "Birinci derece, aralık gösterimi"
+      },
+      {
+       "id": "kpss.math.7",
+       "name": "Mutlak Değer",
+       "sub": "Tanım, denklem, eşitsizlik"
+      },
+      {
+       "id": "kpss.math.8",
+       "name": "Üslü Sayılar",
+       "sub": "Kurallar, denklemler"
+      },
+      {
+       "id": "kpss.math.9",
+       "name": "Köklü Sayılar",
+       "sub": "Kurallar, rasyonelleştirme"
+      },
+      {
+       "id": "kpss.math.10",
+       "name": "Çarpanlara Ayırma",
+       "sub": "Ortak çarpan, özdeşlikler, gruplama"
+      },
+      {
+       "id": "kpss.math.11",
+       "name": "Oran-Orantı",
+       "sub": "Doğru-ters orantı, bileşik orantı"
+      },
+      {
+       "id": "kpss.math.12",
+       "name": "Problemler",
+       "sub": "Sayı, yaş, işçi-havuz, hareket, karışım, kâr-zarar, faiz, yüzde"
+      },
+      {
+       "id": "kpss.math.13",
+       "name": "Kümeler",
+       "sub": "Gösterim, işlemler, Venn şeması"
+      },
+      {
+       "id": "kpss.math.14",
+       "name": "İşlem",
+       "sub": "Tanımlı işlem, modüler aritmetik"
+      },
+      {
+       "id": "kpss.math.15",
+       "name": "Permütasyon-Kombinasyon",
+       "sub": "Sayma kuralları, sıralama, seçme"
+      },
+      {
+       "id": "kpss.math.16",
+       "name": "Olasılık",
+       "sub": "Basit olay, bileşik olay"
+      },
+      {
+       "id": "kpss.math.17",
+       "name": "Tablo-Grafik",
+       "sub": "Tablo, sütun, çizgi, daire grafiği yorumlama"
+      },
+      {
+       "id": "kpss.math.18",
+       "name": "Temel Geometri",
+       "sub": "Açılar, üçgen, dörtgen, çember, katı cisimler (alan-hacim)"
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "title": "Tarih",
+     "questions": 27,
+     "items": [
+      {
+       "id": "kpss.history.1",
+       "name": "İslamiyet Öncesi Türk Tarihi",
+       "sub": "İlk Türk devletleri (Asya Hun, Göktürk, Uygur), kültür-medeniyet"
+      },
+      {
+       "id": "kpss.history.2",
+       "name": "Türk-İslam Devletleri",
+       "sub": "Karahanlı, Gazneli, Büyük Selçuklu, kültür-medeniyet"
+      },
+      {
+       "id": "kpss.history.3",
+       "name": "Anadolu Selçuklu",
+       "sub": "Kuruluş, Haçlı seferleri, Moğol, kültür"
+      },
+      {
+       "id": "kpss.history.4",
+       "name": "Osmanlı Kuruluş",
+       "sub": "Osman, Orhan, I. Murat, Yıldırım"
+      },
+      {
+       "id": "kpss.history.5",
+       "name": "Osmanlı Yükselme",
+       "sub": "Fatih, Yavuz, Kanuni"
+      },
+      {
+       "id": "kpss.history.6",
+       "name": "Osmanlı Duraklama",
+       "sub": "XVII. yy, ıslahatlar"
+      },
+      {
+       "id": "kpss.history.7",
+       "name": "Osmanlı Gerileme",
+       "sub": "XVIII. yy, Lale Devri, ıslahatlar"
+      },
+      {
+       "id": "kpss.history.8",
+       "name": "Osmanlı Dağılma",
+       "sub": "XIX. yy, Tanzimat, Meşrutiyet"
+      },
+      {
+       "id": "kpss.history.9",
+       "name": "Osmanlı Kültür-Uygarlık",
+       "sub": "Devlet, ordu, hukuk, ekonomi, sanat"
+      },
+      {
+       "id": "kpss.history.10",
+       "name": "XX. yy Başları",
+       "sub": "Trablusgarp, Balkan Savaşları"
+      },
+      {
+       "id": "kpss.history.11",
+       "name": "I. Dünya Savaşı",
+       "sub": "Nedenler, cepheler, sonuçlar"
+      },
+      {
+       "id": "kpss.history.12",
+       "name": "Mondros ve İşgaller",
+       "sub": "Mondros, işgaller, cemiyetler"
+      },
+      {
+       "id": "kpss.history.13",
+       "name": "Kongreler",
+       "sub": "Amasya, Erzurum, Sivas"
+      },
+      {
+       "id": "kpss.history.14",
+       "name": "Millî Mücadele",
+       "sub": "Hazırlık, cepheler (Doğu, Güney, Batı), antlaşmalar"
+      },
+      {
+       "id": "kpss.history.15",
+       "name": "TBMM Dönemi",
+       "sub": "I. TBMM, ayaklanmalar, siyasi gelişmeler"
+      },
+      {
+       "id": "kpss.history.16",
+       "name": "Atatürk İlke ve İnkılapları",
+       "sub": "Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik, İnkılapçılık; siyasi, hukuk, eğitim, ekonomi, toplumsal inkılaplar"
+      },
+      {
+       "id": "kpss.history.17",
+       "name": "Atatürk Dönemi İç-Dış Politika",
+       "sub": "Çok partili hayat, dış politika"
+      },
+      {
+       "id": "kpss.history.18",
+       "name": "Çağdaş Türk ve Dünya Tarihi",
+       "sub": "II. Dünya Savaşı, Soğuk Savaş, küreselleşme"
+      }
+     ]
+    },
+    {
+     "id": "geography",
+     "title": "Coğrafya",
+     "questions": 18,
+     "items": [
+      {
+       "id": "kpss.geography.1",
+       "name": "Coğrafi Konum",
+       "sub": "Matematik konum, özel konum, etkileri"
+      },
+      {
+       "id": "kpss.geography.2",
+       "name": "Yer Şekilleri",
+       "sub": "Dağ, ova, plato, yayla; oluşum"
+      },
+      {
+       "id": "kpss.geography.3",
+       "name": "İklim",
+       "sub": "İklim elemanları, Türkiye iklim tipleri"
+      },
+      {
+       "id": "kpss.geography.4",
+       "name": "Bitki Örtüsü",
+       "sub": "Orman, maki, bozkır, çayır"
+      },
+      {
+       "id": "kpss.geography.5",
+       "name": "Toprak Tipleri",
+       "sub": "Zonal, azonal, intrazonal"
+      },
+      {
+       "id": "kpss.geography.6",
+       "name": "Akarsular",
+       "sub": "Oluşum, akış, havza"
+      },
+      {
+       "id": "kpss.geography.7",
+       "name": "Göller",
+       "sub": "Tektonik, karstik, volkanik, set"
+      },
+      {
+       "id": "kpss.geography.8",
+       "name": "Yer Altı Suları",
+       "sub": "Kaynak, yeraltı suyu"
+      },
+      {
+       "id": "kpss.geography.9",
+       "name": "Nüfus",
+       "sub": "Nüfus artışı, dağılışı, piramit"
+      },
+      {
+       "id": "kpss.geography.10",
+       "name": "Yerleşme",
+       "sub": "Kır-kent, yerleşme tipleri"
+      },
+      {
+       "id": "kpss.geography.11",
+       "name": "Tarım",
+       "sub": "Tarım ürünleri, tarım politikaları"
+      },
+      {
+       "id": "kpss.geography.12",
+       "name": "Hayvancılık",
+       "sub": "Besicilik, kümes"
+      },
+      {
+       "id": "kpss.geography.13",
+       "name": "Madencilik",
+       "sub": "Madenler, çıkarıldığı yerler"
+      },
+      {
+       "id": "kpss.geography.14",
+       "name": "Sanayi",
+       "sub": "Sanayi kolları, dağılışı"
+      },
+      {
+       "id": "kpss.geography.15",
+       "name": "Enerji",
+       "sub": "Yenilenebilir, fosil, santraller"
+      },
+      {
+       "id": "kpss.geography.16",
+       "name": "Ulaşım",
+       "sub": "Karayolu, demiryolu, denizyolu, havayolu"
+      },
+      {
+       "id": "kpss.geography.17",
+       "name": "Ticaret",
+       "sub": "İç-dış ticaret"
+      },
+      {
+       "id": "kpss.geography.18",
+       "name": "Turizm",
+       "sub": "Turizm çeşitleri, bölgeler"
+      }
+     ]
+    },
+    {
+     "id": "civics",
+     "title": "Vatandaşlık",
+     "questions": 9,
+     "items": [
+      {
+       "id": "kpss.civics.1",
+       "name": "Hukuk Başlangıcı",
+       "sub": "Hukukun tanımı, kaynakları, dalları"
+      },
+      {
+       "id": "kpss.civics.2",
+       "name": "Anayasa",
+       "sub": "Temel ilkeler, temel hak ve ödevler, yasama-yürütme-yargı"
+      },
+      {
+       "id": "kpss.civics.3",
+       "name": "İnsan Hakları",
+       "sub": "Uluslararası belgeler, koruma mekanizmaları"
+      },
+      {
+       "id": "kpss.civics.4",
+       "name": "İdare Hukuku",
+       "sub": "İdarenin yapısı, kamu görevlileri, idari işlemler"
+      }
+     ]
+    },
+    {
+     "id": "current",
+     "title": "Güncel",
+     "questions": 6,
+     "items": [
+      {
+       "id": "kpss.current.1",
+       "name": "Türkiye güncel (son 1 yıl)",
+       "sub": ""
+      },
+      {
+       "id": "kpss.current.2",
+       "name": "Dünya güncel",
+       "sub": ""
+      },
+      {
+       "id": "kpss.current.3",
+       "name": "Kültürel/sosyoekonomik güncel",
+       "sub": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "english",
+   "groups": [
+    {
+     "id": "all",
+     "title": "",
+     "items": [
+      {
+       "id": "english.a1",
+       "name": "A1",
+       "sub": "To be, şahıs zamirleri, tekil-çoğul, a/an/the, iyelik, işaret zamirleri, temel soru-olumsuz, Present Simple, Present Continuous, emir kipi, temel sıfatlar, sayılar, renkler, aile, saat-tarih",
+       "meta": "Ara"
+      },
+      {
+       "id": "english.a2",
+       "name": "A2",
+       "sub": "Past Simple (regular-irregular), Future (will/going to), Modals (can/could/must/should/may/might/have to), Comparatives-Superlatives, as...as, too-enough, sayılabilen-sayılamayan isimler, edatlar",
+       "meta": "Oca"
+      },
+      {
+       "id": "english.b1",
+       "name": "B1",
+       "sub": "Present Perfect (for/since/already/yet/just), Past Perfect, Passive Voice, Conditionals (0-1-2), Reported Speech, Relative Clause, bağlaçlar, phrasal verbs, collocations",
+       "meta": "Şub-Mar"
+      },
+      {
+       "id": "english.b2",
+       "name": "B2",
+       "sub": "Conditionals (3, mixed), wish, advanced passive, modal perfects, participle clauses, inversion giriş",
+       "meta": "Nis-May"
+      },
+      {
+       "id": "english.c1",
+       "name": "C1",
+       "sub": "İleri zaman-modalite, karmaşık cümle yapıları, akademik-teknik dilbilgisi",
+       "meta": "Uzun aradan sonra"
+      },
+      {
+       "id": "english.kelime",
+       "name": "Kelime",
+       "sub": "Günde 10 kelime → 6 ayda ~1800; teknik kelime defteri (AI + Blender)",
+       "meta": "Her gün"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "modeling",
+   "groups": [
+    {
+     "id": "all",
+     "title": "",
+     "items": [
+      {
+       "id": "modeling.1",
+       "name": "Arayüz & Temel",
+       "sub": "Arayüz, transform (move/rotate/scale), extrude, bevel, loop cut, modifier’lar",
+       "meta": "Ara"
+      },
+      {
+       "id": "modeling.2",
+       "name": "Nesne Modelleme",
+       "sub": "Basit eşya (masa, sandalye, bardak), mimari parça (duvar, kapı, çatı), mobilya",
+       "meta": "Oca"
+      },
+      {
+       "id": "modeling.3",
+       "name": "Materyal & Doku",
+       "sub": "PBR giriş (base color, roughness, metallic, normal map), image texture, UV giriş, shader node, prosedürel (noise, voronoi), ahşap-metal-cam",
+       "meta": "Şub"
+      },
+      {
+       "id": "modeling.4",
+       "name": "Karakter Blok-out",
+       "sub": "Silüet, oranlar, referans, gövde-kafa-kol-bacak, yüz-el-ayak detay",
+       "meta": "Mar"
+      },
+      {
+       "id": "modeling.5",
+       "name": "Retopology & UV",
+       "sub": "Temiz topoloji, seam, unwrap, doku yerleştirme",
+       "meta": "Nis"
+      },
+      {
+       "id": "modeling.6",
+       "name": "Rigging & Animasyon",
+       "sub": "İskelet, kemik, ağırlık boyama, keyframe, timeline, basit yürüyüş",
+       "meta": "May"
+      },
+      {
+       "id": "modeling.7",
+       "name": "Render & Portfolyo",
+       "sub": "Işık, kamera, kompozisyon, turntable render",
+       "meta": "May + sonrası"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

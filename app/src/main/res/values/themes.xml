@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Tempo" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/kpss</item>
+    </style>
+
+    <!-- Shown while the app starts; MainActivity switches back to Theme.Tempo. -->
+    <style name="Theme.Tempo.Launch" parent="Theme.Tempo">
+        <item name="android:windowBackground">@drawable/splash</item>
+    </style>
+
+    <style name="Theme.Tempo.Alarm" parent="Theme.Tempo">
+        <item name="android:windowBackground">@color/alarm_bg</item>
+    </style>
+</resources>
